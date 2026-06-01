@@ -1,0 +1,993 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sandhiya R M | ECE Student & Aspiring Software Engineer | Sona College</title>
+    <meta name="description" content="Official student portfolio of Sandhiya R M. Pursuing B.E. (Electronics and Computer Engineering) at Sona College of Technology, Salem. Dedicated to software systems, web applications, and programming.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Premium Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom Style Sheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Page Loading Animation -->
+    <div id="preloader" class="preloader">
+        <div class="loader-content">
+            <div class="loader-circle"></div>
+            <span class="loader-text">SRM</span>
+        </div>
+    </div>
+
+    <!-- Mouse Glow & Cursor Effects -->
+    <div class="cursor-glow" id="cursorGlow"></div>
+    <div class="custom-cursor" id="customCursor"></div>
+
+    <!-- Interactive Particle Background Canvas -->
+    <canvas id="particleCanvas" class="background-particles"></canvas>
+
+    <!-- Background Floating Geometric Shapes -->
+    <div class="floating-shapes">
+        <div class="shape shape-1"></div>
+        <div class="shape shape-2"></div>
+        <div class="shape shape-3"></div>
+    </div>
+
+    <!-- Scroll Progress Indicator -->
+    <div class="scroll-progress-container">
+        <div class="scroll-progress-bar" id="scrollProgress"></div>
+    </div>
+
+    <!-- Floating Navigation Bar -->
+    <header class="glass-header">
+        <div class="nav-container">
+            <a href="#" class="logo-text">Sandhiya<span>.</span></a>
+            <nav class="nav-menu" id="navMenu">
+                <ul>
+                    <li><a href="#hero" class="nav-link active">Home</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#education" class="nav-link">Education</a></li>
+                    <li><a href="#experience" class="nav-link">Experience</a></li>
+                    <li><a href="#skills" class="nav-link">Skills</a></li>
+                    <li><a href="#projects" class="nav-link">Projects</a></li>
+                    <li><a href="#certificates" class="nav-link">Certificates</a></li>
+                    <li><a href="#achievements" class="nav-link">Achievements</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="nav-actions">
+                <!-- Dark/Light Theme Toggle Switch -->
+                <button id="themeToggle" class="theme-toggle" aria-label="Toggle dark/light theme">
+                    <i class="fa-solid fa-moon"></i>
+                </button>
+                <!-- Hamburger menu for mobile -->
+                <button id="menuToggle" class="menu-toggle" aria-label="Toggle menu">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero-section">
+            <div class="hero-container container">
+                <div class="hero-text-content">
+                    <div class="intro-card-badge reveal">
+                        <span class="badge-dot"></span> Welcome to My Portfolio
+                    </div>
+                    <h1 class="hero-title reveal">
+                        Hi, I'm <br><span class="highlight-text">SANDHIYA R M</span>
+                    </h1>
+                    <h2 class="hero-subtitle reveal">
+                        <span class="typing-text-wrapper">
+                            I am a <span id="typing-text" class="typing-text"></span>
+                        </span>
+                    </h2>
+                    <p class="hero-description reveal">
+                        A passionate Electronics and Computer Engineering student at Sona College of Technology, Salem. Dedicated to designing premium systems, robust software applications, and solving real-world challenges through creative programming.
+                    </p>
+                    <div class="hero-buttons reveal">
+                        <a href="resume.html" target="_blank" class="btn btn-primary" id="downloadResumeHero">
+                            <i class="fa-solid fa-file-invoice"></i> View Premium Resume
+                        </a>
+                        <a href="#contact" class="btn btn-secondary">
+                            Get In Touch <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+                    <!-- Social icons -->
+                    <div class="hero-socials reveal">
+                        <a href="https://www.linkedin.com/in/sandhiya-r-m-7b41ab327?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" aria-label="LinkedIn Profile" class="social-icon-btn"><i class="fa-brands fa-linkedin-in"></i></a>
+                        <a href="https://github.com/sandhiya-rm07" target="_blank" aria-label="GitHub Profile" class="social-icon-btn"><i class="fa-brands fa-github"></i></a>
+                        <a href="mailto:sandhiya.24exe@sonatech.ac.in" aria-label="Email Address" class="social-icon-btn"><i class="fa-solid fa-envelope"></i></a>
+                    </div>
+                </div>
+                
+                <div class="hero-media reveal-fade-in">
+                    <div class="profile-frame-container">
+                        <div class="profile-glow-ring"></div>
+                        <div class="profile-image-wrapper">
+                            <img src="assets/images/profile.jpg" alt="Sandhiya R M Headshot" id="profileImage">
+                        </div>
+                        <div class="floating-badge badge-1">
+                            <i class="fa-solid fa-graduation-cap"></i>
+                            <span>Student</span>
+                        </div>
+                        <div class="floating-badge badge-2">
+                            <i class="fa-solid fa-code"></i>
+                            <span>Developer</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <a href="#about" class="scroll-down-btn" aria-label="Scroll Down">
+                <span>Scroll Down</span>
+                <i class="fa-solid fa-chevron-down animated-bounce"></i>
+            </a>
+        </section>
+
+        <!-- About Me Section -->
+        <section id="about" class="about-section section-padding">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-subtitle">Discover My Journey</span>
+                    <h2 class="section-title">About Me</h2>
+                    <div class="title-underline"></div>
+                </div>
+
+                <div class="about-grid split-screen">
+                    <div class="about-info-col reveal-left">
+                        <div class="about-card-glass">
+                            <h3>Who I Am</h3>
+                            <p class="about-text-lead">
+                                I am an ambitious 3rd-year engineering student at Sona College of Technology, Salem, pursuing my technical education with a deep interest in software systems, code development, and responsive layouts.
+                            </p>
+                            <p>
+                                My academic journey is filled with practical projects, problem-solving, and a keen focus on software architecture. Having participated in Sona College's flagship Techathon, I thrive on collaborative engineering challenges and turning computational logic into beautiful, user-first realities.
+                            </p>
+                            <div class="about-credentials">
+                                <div class="credential-item">
+                                    <span class="cred-label">Full Name:</span>
+                                    <span class="cred-value">Sandhiya R M</span>
+                                </div>
+                                <div class="credential-item">
+                                    <span class="cred-label">Role:</span>
+                                    <span class="cred-value">3rd Year Engineering Student & Aspiring Software Engineer</span>
+                                </div>
+                                <div class="credential-item">
+                                    <span class="cred-label">Interests:</span>
+                                    <span class="cred-value">Software Engineering, Full-Stack Web Systems, Front-End Design</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="about-stats-col reveal-right">
+                        <div class="stats-grid">
+                            <!-- Stat Card 1 -->
+                            <div class="stat-card neumorphic-hover">
+                                <div class="stat-icon-wrapper color-lavender">
+                                    <i class="fa-solid fa-cubes"></i>
+                                </div>
+                                <div class="stat-num" data-val="12">0</div>
+                                <div class="stat-label">Projects Completed</div>
+                            </div>
+                            <!-- Stat Card 2 -->
+                            <div class="stat-card neumorphic-hover">
+                                <div class="stat-icon-wrapper color-pink">
+                                    <i class="fa-solid fa-certificate"></i>
+                                </div>
+                                <div class="stat-num" data-val="8">0</div>
+                                <div class="stat-label">Certifications Earned</div>
+                            </div>
+                            <!-- Stat Card 3 -->
+                            <div class="stat-card neumorphic-hover">
+                                <div class="stat-icon-wrapper color-blue">
+                                    <i class="fa-solid fa-screwdriver-wrench"></i>
+                                </div>
+                                <div class="stat-num" data-val="25">0</div>
+                                <div class="stat-label">Skills Acquired</div>
+                            </div>
+                            <!-- Stat Card 4 -->
+                            <div class="stat-card neumorphic-hover">
+                                <div class="stat-icon-wrapper color-gold">
+                                    <i class="fa-solid fa-trophy"></i>
+                                </div>
+                                <div class="stat-num" data-val="5">0</div>
+                                <div class="stat-label">Academic Trophies</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education Timeline Section -->
+        <section id="education" class="education-section section-padding secondary-bg">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-subtitle">Academic Milestones</span>
+                    <h2 class="section-title">Education Timeline</h2>
+                    <div class="title-underline"></div>
+                </div>
+
+                <div class="timeline-container vertical-timeline">
+                    <!-- School Node (10th Grade) -->
+                    <div class="timeline-item reveal">
+                        <div class="timeline-node glow-node-lavender">
+                            <i class="fa-solid fa-school"></i>
+                        </div>
+                        <div class="timeline-content glass-card">
+                            <span class="timeline-date">2017 - 2018</span>
+                            <h3 class="timeline-title">Secondary Education (10th Grade)</h3>
+                            <h4 class="timeline-sub">Ramana Academy, Rajapalayam</h4>
+                            <p class="timeline-text">
+                                Completed secondary education with high academic standing, building a strong core in quantitative subjects and logical reasoning.
+                            </p>
+                            <div class="timeline-badges">
+                                <span class="badge badge-lavender"><i class="fa-solid fa-star"></i> Outstanding Performance</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- School Node (12th Grade) -->
+                    <div class="timeline-item reveal">
+                        <div class="timeline-node glow-node-blue">
+                            <i class="fa-solid fa-school"></i>
+                        </div>
+                        <div class="timeline-content glass-card">
+                            <span class="timeline-date">2018 - 2020</span>
+                            <h3 class="timeline-title">Higher Secondary Education (12th Grade)</h3>
+                            <h4 class="timeline-sub">RGM Matriculation, Udumalpet</h4>
+                            <p class="timeline-text">
+                                Completed higher secondary school focusing on Mathematics, Physics, and Chemistry, laying down technical analytical basics.
+                            </p>
+                            <div class="timeline-badges">
+                                <span class="badge badge-blue"><i class="fa-solid fa-medal"></i> Distinction Class</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- College Node (Current) -->
+                    <div class="timeline-item reveal">
+                        <div class="timeline-node glow-node-pink">
+                            <i class="fa-solid fa-graduation-cap"></i>
+                        </div>
+                        <div class="timeline-content glass-card current-education">
+                            <span class="timeline-date">2023 - Present</span>
+                            <span class="status-indicator">Current</span>
+                            <h3 class="timeline-title">B.E. in Electronics and Computer Engineering</h3>
+                            <h4 class="timeline-sub">Sona College of Technology, Salem</h4>
+                            <p class="timeline-text">
+                                Currently pursuing undergraduation (3rd year) with specialized focus in Software Engineering, Web Technologies, Database Architectures, and coding practices.
+                            </p>
+                            <div class="timeline-badges">
+                                <span class="badge badge-pink"><i class="fa-solid fa-chart-line"></i> Current CGPA: 7.95</span>
+                                <span class="badge badge-gold"><i class="fa-solid fa-code"></i> Software Development</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience & Internship Section -->
+        <section id="experience" class="experience-section section-padding">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-subtitle">Real-World Exposure</span>
+                    <h2 class="section-title">Experience & Internships</h2>
+                    <div class="title-underline"></div>
+                </div>
+
+                <div class="experience-grid">
+                    <!-- Exp Item 1 -->
+                    <div class="exp-card glass-card reveal-left">
+                        <div class="exp-header">
+                            <div class="exp-meta">
+                                <span class="exp-duration">June 2025 - August 2025</span>
+                                <span class="exp-company">TechSol Labs</span>
+                            </div>
+                            <h3 class="exp-title">Software Engineering Intern</h3>
+                        </div>
+                        <p class="exp-desc">
+                            Worked with the frontend development team to rebuild the customer analytics portal. Developed modern interactive dashboards, integrated secure REST APIs, and improved page rendering performance by 35%.
+                        </p>
+                        <ul class="exp-bullets">
+                            <li>Implemented lightweight charts and widgets with glassmorphic visuals.</li>
+                            <li>Designed robust forms with customized validations.</li>
+                            <li>Collaborated using Git and Agile Scrum methodologies in a 10-person developer environment.</li>
+                        </ul>
+                    </div>
+
+                    <!-- Exp Item 2 -->
+                    <div class="exp-card glass-card reveal-right">
+                        <div class="exp-header">
+                            <div class="exp-meta">
+                                <span class="exp-duration">January 2025 - May 2025</span>
+                                <span class="exp-company">OpenSource Org</span>
+                            </div>
+                            <h3 class="exp-title">Frontend Developer Contributor</h3>
+                        </div>
+                        <p class="exp-desc">
+                            Contributed to core accessibility components for an open-source Design System. Handled cross-browser responsiveness fixes and designed a clean layout for landing pages.
+                        </p>
+                        <ul class="exp-bullets">
+                            <li>Built semantic markup and custom focus rings ensuring WCAG compliance.</li>
+                            <li>Developed 8+ custom-styled reusable interactive panels.</li>
+                            <li>Created thorough developer documentation, boosting open-source onboarding.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills-section section-padding secondary-bg">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-subtitle">Expertise Matrix</span>
+                    <h2 class="section-title">My Skills</h2>
+                    <div class="title-underline"></div>
+                </div>
+
+                <div class="skills-wrapper">
+                    <!-- Technical Skills & Circular Indicators -->
+                    <div class="skills-category-card glass-card reveal">
+                        <h3 class="category-heading"><i class="fa-solid fa-code"></i> Technical & Circular Progress</h3>
+                        <div class="circular-skills-grid">
+                            <!-- Skill 1 -->
+                            <div class="circular-skill">
+                                <div class="svg-container">
+                                    <svg class="circular-svg" viewBox="0 0 100 100">
+                                        <circle class="bg-circle" cx="50" cy="50" r="40"></circle>
+                                        <circle class="progress-circle color-lavender" cx="50" cy="50" r="40" data-pct="90"></circle>
+                                    </svg>
+                                    <div class="circle-val">90%</div>
+                                </div>
+                                <span class="skill-name">Frontend Architecture</span>
+                            </div>
+                            <!-- Skill 2 -->
+                            <div class="circular-skill">
+                                <div class="svg-container">
+                                    <svg class="circular-svg" viewBox="0 0 100 100">
+                                        <circle class="bg-circle" cx="50" cy="50" r="40"></circle>
+                                        <circle class="progress-circle color-pink" cx="50" cy="50" r="40" data-pct="85"></circle>
+                                    </svg>
+                                    <div class="circle-val">85%</div>
+                                </div>
+                                <span class="skill-name">Python & Core AI</span>
+                            </div>
+                            <!-- Skill 3 -->
+                            <div class="circular-skill">
+                                <div class="svg-container">
+                                    <svg class="circular-svg" viewBox="0 0 100 100">
+                                        <circle class="bg-circle" cx="50" cy="50" r="40"></circle>
+                                        <circle class="progress-circle color-blue" cx="50" cy="50" r="40" data-pct="80"></circle>
+                                    </svg>
+                                    <div class="circle-val">80%</div>
+                                </div>
+                                <span class="skill-name">Data Architectures</span>
+                            </div>
+                            <!-- Skill 4 -->
+                            <div class="circular-skill">
+                                <div class="svg-container">
+                                    <svg class="circular-svg" viewBox="0 0 100 100">
+                                        <circle class="bg-circle" cx="50" cy="50" r="40"></circle>
+                                        <circle class="progress-circle color-gold" cx="50" cy="50" r="40" data-pct="75"></circle>
+                                    </svg>
+                                    <div class="circle-val">75%</div>
+                                </div>
+                                <span class="skill-name">Cloud Orchestration</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Detailed Linear Skill Bars Grid -->
+                    <div class="skills-split-grid">
+                        <!-- Programming Languages & Tools -->
+                        <div class="skills-category-card glass-card reveal-left">
+                            <h3 class="category-heading"><i class="fa-solid fa-laptop-code"></i> Development & Tools</h3>
+                            <div class="linear-skills-list">
+                                <!-- Bar 1 -->
+                                <div class="linear-skill-item">
+                                    <div class="skill-info">
+                                        <span class="skill-label">HTML5 / CSS3 / Vanilla JS</span>
+                                        <span class="skill-percentage">95%</span>
+                                    </div>
+                                    <div class="progress-bar-bg">
+                                        <div class="progress-bar-fill color-lavender" data-width="95%"></div>
+                                    </div>
+                                </div>
+                                <!-- Bar 2 -->
+                                <div class="linear-skill-item">
+                                    <div class="skill-info">
+                                        <span class="skill-label">React & Next.js Ecosystem</span>
+                                        <span class="skill-percentage">88%</span>
+                                    </div>
+                                    <div class="progress-bar-bg">
+                                        <div class="progress-bar-fill color-pink" data-width="88%"></div>
+                                    </div>
+                                </div>
+                                <!-- Bar 3 -->
+                                <div class="linear-skill-item">
+                                    <div class="skill-info">
+                                        <span class="skill-label">Git / GitHub / CI-CD Pipelines</span>
+                                        <span class="skill-percentage">90%</span>
+                                    </div>
+                                    <div class="progress-bar-bg">
+                                        <div class="progress-bar-fill color-blue" data-width="90%"></div>
+                                    </div>
+                                </div>
+                                <!-- Bar 4 -->
+                                <div class="linear-skill-item">
+                                    <div class="skill-info">
+                                        <span class="skill-label">Docker & Containerization</span>
+                                        <span class="skill-percentage">70%</span>
+                                    </div>
+                                    <div class="progress-bar-bg">
+                                        <div class="progress-bar-fill color-gold" data-width="70%"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Soft Skills Card -->
+                        <div class="skills-category-card glass-card reveal-right">
+                            <h3 class="category-heading"><i class="fa-solid fa-users"></i> Professional & Soft Skills</h3>
+                            <div class="linear-skills-list">
+                                <!-- Bar 1 -->
+                                <div class="linear-skill-item">
+                                    <div class="skill-info">
+                                        <span class="skill-label">Team Collaboration & Agile</span>
+                                        <span class="skill-percentage">95%</span>
+                                    </div>
+                                    <div class="progress-bar-bg">
+                                        <div class="progress-bar-fill color-lavender" data-width="95%"></div>
+                                    </div>
+                                </div>
+                                <!-- Bar 2 -->
+                                <div class="linear-skill-item">
+                                    <div class="skill-info">
+                                        <span class="skill-label">Creative Problem Solving</span>
+                                        <span class="skill-percentage">92%</span>
+                                    </div>
+                                    <div class="progress-bar-bg">
+                                        <div class="progress-bar-fill color-pink" data-width="92%"></div>
+                                    </div>
+                                </div>
+                                <!-- Bar 3 -->
+                                <div class="linear-skill-item">
+                                    <div class="skill-info">
+                                        <span class="skill-label">Effective Communication</span>
+                                        <span class="skill-percentage">90%</span>
+                                    </div>
+                                    <div class="progress-bar-bg">
+                                        <div class="progress-bar-fill color-blue" data-width="90%"></div>
+                                    </div>
+                                </div>
+                                <!-- Bar 4 -->
+                                <div class="linear-skill-item">
+                                    <div class="skill-info">
+                                        <span class="skill-label">Adaptability & Fast Onboarding</span>
+                                        <span class="skill-percentage">95%</span>
+                                    </div>
+                                    <div class="progress-bar-bg">
+                                        <div class="progress-bar-fill color-gold" data-width="95%"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Showcase Section -->
+        <section id="projects" class="projects-section section-padding">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-subtitle">Stunning Innovations</span>
+                    <h2 class="section-title">Projects Showcase</h2>
+                    <div class="title-underline"></div>
+                </div>
+
+                <div class="projects-grid">
+                    <!-- Project 1 -->
+                    <div class="project-card glass-card spotlight-card reveal">
+                        <div class="project-img-wrapper">
+                            <img src="assets/images/project1.png" alt="Analytics Dashboard Mockup">
+                            <div class="project-overlay">
+                                <a href="https://github.com" target="_blank" class="overlay-btn" aria-label="Project 1 GitHub"><i class="fa-brands fa-github"></i></a>
+                                <a href="#" class="overlay-btn" aria-label="Project 1 Live Demo"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <h3 class="project-title">Neumorphic Analytics Portal</h3>
+                            <p class="project-description">
+                                A visually beautiful and modern customer intelligence dashboard presenting statistics through custom canvas visualizations and soft-tactile toggles.
+                            </p>
+                            <div class="project-tech-tags">
+                                <span class="tech-tag">HTML5 Canvas</span>
+                                <span class="tech-tag">CSS3 variables</span>
+                                <span class="tech-tag">ES6 Vanilla</span>
+                            </div>
+                            <div class="project-actions">
+                                <a href="https://github.com" target="_blank" class="btn-text"><i class="fa-brands fa-github"></i> Source Code</a>
+                                <a href="#" class="btn-text"><i class="fa-solid fa-circle-play"></i> Live Demo</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 2 -->
+                    <div class="project-card glass-card spotlight-card reveal">
+                        <div class="project-img-wrapper">
+                            <img src="assets/images/project2.png" alt="Mobile App Mockup">
+                            <div class="project-overlay">
+                                <a href="https://github.com" target="_blank" class="overlay-btn" aria-label="Project 2 GitHub"><i class="fa-brands fa-github"></i></a>
+                                <a href="#" class="overlay-btn" aria-label="Project 2 Live Demo"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <h3 class="project-title">Smart Task Manager</h3>
+                            <p class="project-description">
+                                Elegant task scheduling dynamic application that allows users to prioritize, manage, and monitor timelines using intuitive drag and drop.
+                            </p>
+                            <div class="project-tech-tags">
+                                <span class="tech-tag">Web API</span>
+                                <span class="tech-tag">Glassmorphism</span>
+                                <span class="tech-tag">LocalStorage</span>
+                            </div>
+                            <div class="project-actions">
+                                <a href="https://github.com" target="_blank" class="btn-text"><i class="fa-brands fa-github"></i> Source Code</a>
+                                <a href="#" class="btn-text"><i class="fa-solid fa-circle-play"></i> Live Demo</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 3 -->
+                    <div class="project-card glass-card spotlight-card reveal">
+                        <div class="project-img-wrapper">
+                            <img src="assets/images/project3.png" alt="Neural Networks Conceptual Visual">
+                            <div class="project-overlay">
+                                <a href="https://github.com" target="_blank" class="overlay-btn" aria-label="Project 3 GitHub"><i class="fa-brands fa-github"></i></a>
+                                <a href="#" class="overlay-btn" aria-label="Project 3 Live Demo"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <h3 class="project-title">Cognitive AI Visualizer</h3>
+                            <p class="project-description">
+                                An interactive ML simulator illustrating network layer configurations, nodes activations, and real-time validation matrices inside custom card components.
+                            </p>
+                            <div class="project-tech-tags">
+                                <span class="tech-tag">Neural Nets</span>
+                                <span class="tech-tag">SVG Animation</span>
+                                <span class="tech-tag">JSON Schema</span>
+                            </div>
+                            <div class="project-actions">
+                                <a href="https://github.com" target="_blank" class="btn-text"><i class="fa-brands fa-github"></i> Source Code</a>
+                                <a href="#" class="btn-text"><i class="fa-solid fa-circle-play"></i> Live Demo</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Certificate Gallery Section -->
+        <section id="certificates" class="certificates-section section-padding secondary-bg">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-subtitle">Verified Accomplishments</span>
+                    <h2 class="section-title">Certificates & Badges</h2>
+                    <div class="title-underline"></div>
+                </div>
+
+                <div class="certificate-categories">
+                    <button class="cert-tab-btn active" data-filter="all">All</button>
+                    <button class="cert-tab-btn" data-filter="software">Software & Programming</button>
+                    <button class="cert-tab-btn" data-filter="data">Data & Digital</button>
+                    <button class="cert-tab-btn" data-filter="college">Sona Co-curricular</button>
+                </div>
+
+                <div class="masonry-grid" id="certificateGrid">
+                    <!-- Certificate 1 (Digital 101) -->
+                    <div class="masonry-item cert-card glass-card reveal" data-category="data">
+                        <div class="cert-image-box">
+                            <img src="assets/images/cert_digital_101.jpg" alt="FutureSkills Prime NASSCOM - Digital 101 Gold Certificate" class="lightbox-trigger">
+                            <div class="cert-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                        </div>
+                        <div class="cert-details">
+                            <div class="cert-badge-rank"><i class="fa-solid fa-medal"></i> Gold (82%)</div>
+                            <h3 class="cert-title">Digital 101 - 30 Hours Certificate</h3>
+                            <p class="cert-org">FutureSkills Prime (NASSCOM)</p>
+                        </div>
+                    </div>
+
+                    <!-- Certificate 2 (Green Computing) -->
+                    <div class="masonry-item cert-card glass-card reveal" data-category="college">
+                        <div class="cert-image-box">
+                            <img src="assets/images/cert_green_computing.jpg" alt="Sona College - Student Organiser Appreciation Certificate (ICGCCCT 2026)" class="lightbox-trigger">
+                            <div class="cert-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                        </div>
+                        <div class="cert-details">
+                            <div class="cert-badge-rank"><i class="fa-solid fa-users"></i> Organiser</div>
+                            <h3 class="cert-title">Student Organiser - ICGCCCT 2026</h3>
+                            <p class="cert-org">Sona College of Technology, Salem</p>
+                        </div>
+                    </div>
+
+                    <!-- Certificate 3 (TN IMPACT) -->
+                    <div class="masonry-item cert-card glass-card reveal" data-category="college">
+                        <div class="cert-image-box">
+                            <img src="assets/images/cert_tn_impact.jpg" alt="TANCAM / Sona College - Student Volunteer Certificate (TN-IMPACT 2026)" class="lightbox-trigger">
+                            <div class="cert-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                        </div>
+                        <div class="cert-details">
+                            <div class="cert-badge-rank"><i class="fa-solid fa-handshake"></i> Volunteer</div>
+                            <h3 class="cert-title">Student Volunteer - TN-IMPACT 2026</h3>
+                            <p class="cert-org">TANCAM & Sona College of Technology</p>
+                        </div>
+                    </div>
+
+                    <!-- Certificate 4 (Data Processing) -->
+                    <div class="masonry-item cert-card glass-card reveal" data-category="data">
+                        <div class="cert-image-box">
+                            <img src="assets/images/cert_data_processing.jpg" alt="FutureSkills Prime NASSCOM - Data Processing and Visualisation Certificate" class="lightbox-trigger">
+                            <div class="cert-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                        </div>
+                        <div class="cert-details">
+                            <div class="cert-badge-rank"><i class="fa-solid fa-chart-bar"></i> Completed</div>
+                            <h3 class="cert-title">Data Processing and Visualisation</h3>
+                            <p class="cert-org">FutureSkills Prime (NASSCOM)</p>
+                        </div>
+                    </div>
+
+                    <!-- Certificate 5 (STEM) -->
+                    <div class="masonry-item cert-card glass-card reveal" data-category="data">
+                        <div class="cert-image-box">
+                            <img src="assets/images/cert_stem.jpg" alt="FutureSkills Prime NASSCOM - Digital Application Fundamentals (STEM)" class="lightbox-trigger">
+                            <div class="cert-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                        </div>
+                        <div class="cert-details">
+                            <div class="cert-badge-rank"><i class="fa-solid fa-microscope"></i> STEM</div>
+                            <h3 class="cert-title">Digital Application Fundamentals</h3>
+                            <p class="cert-org">FutureSkills Prime (NASSCOM)</p>
+                        </div>
+                    </div>
+
+                    <!-- Certificate 6 (Acquiring Data) -->
+                    <div class="masonry-item cert-card glass-card reveal" data-category="data">
+                        <div class="cert-image-box">
+                            <img src="assets/images/cert_acquiring_data.jpg" alt="FutureSkills Prime NASSCOM - Acquiring Data Certificate" class="lightbox-trigger">
+                            <div class="cert-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                        </div>
+                        <div class="cert-details">
+                            <div class="cert-badge-rank"><i class="fa-solid fa-database"></i> Core Data</div>
+                            <h3 class="cert-title">Acquiring Data Certificate</h3>
+                            <p class="cert-org">FutureSkills Prime (NASSCOM)</p>
+                        </div>
+                    </div>
+
+                    <!-- Certificate 7 (Prog Techniques) -->
+                    <div class="masonry-item cert-card glass-card reveal" data-category="software">
+                        <div class="cert-image-box">
+                            <img src="assets/images/cert_prog_techniques.jpg" alt="Bharathidasan University - Programming Techniques (First Class with Exemplary)" class="lightbox-trigger">
+                            <div class="cert-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                        </div>
+                        <div class="cert-details">
+                            <div class="cert-badge-rank"><i class="fa-solid fa-star"></i> First Class (Exemplary)</div>
+                            <h3 class="cert-title">Programming Techniques under SUITS</h3>
+                            <p class="cert-org">Bharathidasan University</p>
+                        </div>
+                    </div>
+
+                    <!-- Certificate 8 (C / C++) -->
+                    <div class="masonry-item cert-card glass-card reveal" data-category="software">
+                        <div class="cert-image-box">
+                            <img src="assets/images/cert_c_cpp.jpg" alt="Bharathidasan University - Programming C & C++ (First Class with Distinction)" class="lightbox-trigger">
+                            <div class="cert-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                        </div>
+                        <div class="cert-details">
+                            <div class="cert-badge-rank"><i class="fa-solid fa-award"></i> First Class (Distinction)</div>
+                            <h3 class="cert-title">Programming in C & C++ under SUITS</h3>
+                            <p class="cert-org">Bharathidasan University</p>
+                        </div>
+                    </div>
+
+                    <!-- Certificate 9 (Office Automation) -->
+                    <div class="masonry-item cert-card glass-card reveal" data-category="software">
+                        <div class="cert-image-box">
+                            <img src="assets/images/cert_office_automation.jpg" alt="Bharathidasan University - Office Automation (First Class with Distinction)" class="lightbox-trigger">
+                            <div class="cert-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                        </div>
+                        <div class="cert-details">
+                            <div class="cert-badge-rank"><i class="fa-solid fa-check-double"></i> First Class (Distinction)</div>
+                            <h3 class="cert-title">Office Automation Certificate under SUITS</h3>
+                            <p class="cert-org">Bharathidasan University</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Custom JS Lightbox Modal -->
+        <div id="lightboxModal" class="lightbox-modal">
+            <span class="lightbox-close">&times;</span>
+            <img class="lightbox-content" id="lightboxImage" alt="Certificate Zoomed">
+            <div id="lightboxCaption" class="lightbox-caption"></div>
+        </div>
+
+        <!-- Achievements Section -->
+        <section id="achievements" class="achievements-section section-padding">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-subtitle">Excellence Honored</span>
+                    <h2 class="section-title">My Achievements</h2>
+                    <div class="title-underline"></div>
+                </div>
+
+                <div class="achievements-grid">
+                    <!-- Achievement 1 -->
+                    <div class="trophy-card glass-card reveal-left">
+                        <div class="trophy-badge-icon color-gold">
+                            <i class="fa-solid fa-trophy"></i>
+                        </div>
+                        <h3 class="trophy-title">Sona Techathon Innovator</h3>
+                        <p class="trophy-subtitle">Sona College of Technology, Salem</p>
+                        <p class="trophy-description">
+                            Collaborated with a development team to conceptualize and build software-based solutions matching real-world challenges, showcasing algorithmic logic and agile teamwork.
+                        </p>
+                        <span class="trophy-stamp"><i class="fa-solid fa-laptop-code"></i> Techathon</span>
+                    </div>
+
+                    <!-- Achievement 2 -->
+                    <div class="trophy-card glass-card reveal">
+                        <div class="trophy-badge-icon color-lavender">
+                            <i class="fa-solid fa-ribbon"></i>
+                        </div>
+                        <h3 class="trophy-title">Consistent Academic Standing</h3>
+                        <p class="trophy-subtitle">ECE Academic Honors</p>
+                        <p class="trophy-description">
+                            Maintained a highly competitive academic standard with a current CGPA of 7.95/10, demonstrating strong grasp of engineering paradigms, web systems, and creative algorithms.
+                        </p>
+                        <span class="trophy-stamp"><i class="fa-solid fa-star"></i> 7.95 CGPA</span>
+                    </div>
+
+                    <!-- Achievement 3 -->
+                    <div class="trophy-card glass-card reveal-right">
+                        <div class="trophy-badge-icon color-blue">
+                            <i class="fa-solid fa-users-gear"></i>
+                        </div>
+                        <h3 class="trophy-title">Aspiring Software Engineer</h3>
+                        <p class="trophy-subtitle">Project & Design Development</p>
+                        <p class="trophy-description">
+                            Actively creating personal software architectures, maintaining professional developer setups, and contributing frontend web pages on GitHub.
+                        </p>
+                        <span class="trophy-stamp"><i class="fa-solid fa-code"></i> Software</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Resume Section (Interactive Preview) -->
+        <section id="resume-preview" class="resume-preview-section section-padding secondary-bg">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-subtitle">Visual Overview</span>
+                    <h2 class="section-title">Interactive Resume Card</h2>
+                    <div class="title-underline"></div>
+                </div>
+
+                <div class="resume-container reveal">
+                    <div class="resume-card-wrapper glass-card">
+                        <!-- Top Header -->
+                        <div class="resume-card-header">
+                            <div class="header-main">
+                                <h2>SANDHIYA R M</h2>
+                                <p>B.E. Electronics & Computer Engineering Student | Sona College</p>
+                            </div>
+                            <div class="header-side">
+                                <a href="resume.html" target="_blank" class="btn btn-primary" id="downloadResumeCard">
+                                    <i class="fa-solid fa-file-invoice"></i> View / Print Resume
+                                </a>
+                            </div>
+                        </div>
+
+                        <!-- Grid content -->
+                        <div class="resume-card-grid">
+                            <!-- Left Col -->
+                            <div class="resume-grid-left">
+                                <div class="resume-block">
+                                    <h3 class="resume-block-title"><i class="fa-solid fa-graduation-cap"></i> Education</h3>
+                                    <div class="resume-item-details">
+                                        <h4>B.E. in Electronics and Computer Engineering</h4>
+                                        <p class="school-place">Sona College of Technology, Salem</p>
+                                        <p class="duration">2023 - Present | Current CGPA: 7.95</p>
+                                    </div>
+                                    <div class="resume-item-details">
+                                        <h4>Higher Secondary Education (12th Grade)</h4>
+                                        <p class="school-place">RGM Matriculation, Udumalpet</p>
+                                        <p class="duration">2018 - 2020 | Distinction Class</p>
+                                    </div>
+                                    <div class="resume-item-details">
+                                        <h4>Secondary Education (10th Grade)</h4>
+                                        <p class="school-place">Ramana Academy, Rajapalayam</p>
+                                        <p class="duration">Completed: 2018</p>
+                                    </div>
+                                </div>
+
+                                <div class="resume-block">
+                                    <h3 class="resume-block-title"><i class="fa-solid fa-circle-nodes"></i> Focus Areas</h3>
+                                    <ul class="focus-bullets">
+                                        <li>Full-Stack Development (HTML/CSS/JS, React, Node)</li>
+                                        <li>Machine Learning Algorithms (Neural Networks, Regression)</li>
+                                        <li>Data Warehouses & Cloud Integration</li>
+                                        <li>UI Glassmorphic Design Structures</li>
+                                    </ul>
+                                </div>
+                            </div>
+
+                            <!-- Right Col -->
+                            <div class="resume-grid-right">
+                                <div class="resume-block">
+                                    <h3 class="resume-block-title"><i class="fa-solid fa-briefcase"></i> Internships & Experience</h3>
+                                    <div class="resume-item-details">
+                                        <h4>Sona Techathon Participant & Developer</h4>
+                                        <p class="school-place">Sona College of Technology, Salem</p>
+                                        <p class="duration">2025</p>
+                                        <p class="description-text">Collaborated in a development team to craft software-based solutions for real-world utility challenges under strict hackathon constraints.</p>
+                                    </div>
+                                    <div class="resume-item-details">
+                                        <h4>Independent Software Project Developer</h4>
+                                        <p class="school-place">Open-Source Developer</p>
+                                        <p class="duration">2024 - Present</p>
+                                        <p class="description-text">Actively building web dashboards, custom layouts, and code structures using modern frontend components on GitHub.</p>
+                                    </div>
+                                </div>
+
+                                <div class="resume-block">
+                                    <h3 class="resume-block-title"><i class="fa-solid fa-award"></i> Core Credentials</h3>
+                                    <p class="cert-inline-item"><strong>Meta Dev:</strong> Web Architecture Credentials (2025)</p>
+                                    <p class="cert-inline-item"><strong>DeepLearning.AI:</strong> Deep Learning Certificate (2025)</p>
+                                    <p class="cert-inline-item"><strong>AWS Academy:</strong> Cloud Practitioner (2024)</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section section-padding secondary-bg">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-subtitle">Get In Touch</span>
+                    <h2 class="section-title">Contact Me</h2>
+                    <div class="title-underline"></div>
+                </div>
+
+                <div class="contact-grid">
+                    <!-- Glassmorphic Form Card -->
+                    <div class="contact-form-col reveal-left">
+                        <div class="contact-card-glass glass-card">
+                            <h3>Send a Message</h3>
+                            <form id="contactForm" class="contact-form">
+                                <div class="form-group">
+                                    <label for="contactName">Your Name</label>
+                                    <div class="input-wrapper">
+                                        <i class="fa-solid fa-user"></i>
+                                        <input type="text" id="contactName" required placeholder="e.g. John Doe">
+                                    </div>
+                                </div>
+                                <div class="form-group">
+                                    <label for="contactEmail">Email Address</label>
+                                    <div class="input-wrapper">
+                                        <i class="fa-solid fa-envelope"></i>
+                                        <input type="email" id="contactEmail" required placeholder="e.g. john@example.com">
+                                    </div>
+                                </div>
+                                <div class="form-group">
+                                    <label for="contactMessage">Message</label>
+                                    <div class="input-wrapper text-area-wrapper">
+                                        <i class="fa-solid fa-comment-dots"></i>
+                                        <textarea id="contactMessage" required rows="5" placeholder="Write your message here..."></textarea>
+                                    </div>
+                                </div>
+                                <button type="submit" class="btn btn-primary btn-block">
+                                    Submit Message <i class="fa-solid fa-paper-plane"></i>
+                                </button>
+                                <div id="formStatus" class="form-status-msg"></div>
+                            </form>
+                        </div>
+                    </div>
+
+                    <!-- Info & Map Card -->
+                    <div class="contact-info-col reveal-right">
+                        <!-- Direct Contacts -->
+                        <div class="direct-contacts glass-card">
+                            <div class="contact-detail-item">
+                                <div class="detail-icon"><i class="fa-solid fa-envelope-open-text"></i></div>
+                                <div class="detail-text">
+                                    <h4>Email Address</h4>
+                                    <p><a href="mailto:sandhiya.24exe@sonatech.ac.in">sandhiya.24exe@sonatech.ac.in</a></p>
+                                </div>
+                            </div>
+                            <div class="contact-detail-item">
+                                <div class="detail-icon"><i class="fa-solid fa-phone"></i></div>
+                                <div class="detail-text">
+                                    <h4>Phone Number</h4>
+                                    <p><a href="tel:9363858657">+91 93638 58657</a></p>
+                                </div>
+                            </div>
+                            <div class="contact-detail-item">
+                                <div class="detail-icon"><i class="fa-solid fa-location-dot"></i></div>
+                                <div class="detail-text">
+                                    <h4>Location</h4>
+                                    <p>Udumalpet, Tamil Nadu, India</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Stylized Map Placeholder -->
+                        <div class="map-card glass-card">
+                            <div class="map-overlay">
+                                <span class="map-pulse"></span>
+                                <div class="map-location-tag">
+                                    <i class="fa-solid fa-location-dot"></i> Sandhiya's Base
+                                </div>
+                            </div>
+                            <img src="assets/images/map.png" alt="Map representing Chennai location" id="locationMap">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="portfolio-footer">
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <a href="#" class="logo-text">Sandhiya<span>.</span></a>
+                <p>Developing premium, responsive web designs & pioneering future professional applications.</p>
+            </div>
+            
+            <div class="footer-links">
+                <h4>Navigations</h4>
+                <ul>
+                    <li><a href="#hero">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-socials-col">
+                <h4>Let's Connect</h4>
+                <div class="footer-social-icons">
+                    <a href="https://www.linkedin.com/in/sandhiya-r-m-7b41ab327?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" aria-label="LinkedIn Link"><i class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="https://github.com/sandhiya-rm07" target="_blank" aria-label="GitHub Link"><i class="fa-brands fa-github"></i></a>
+                    <a href="mailto:sandhiya.24exe@sonatech.ac.in" aria-label="Email Link"><i class="fa-solid fa-envelope"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container footer-bottom-inner">
+                <p>&copy; 2026 Sandhiya R M. All rights reserved.</p>
+                <p class="passion-signature">Designed with <i class="fa-solid fa-heart beat-animation"></i> by Sandhiya R M</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Core Script -->
+    <script src="script.js"></script>
+</body>
+</html>
